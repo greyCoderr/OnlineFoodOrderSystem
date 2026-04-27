@@ -19,8 +19,8 @@ Menu Feature
 Cart Feature
 - View all items added to the cart.
 - See total price.
-- Option to **Confirm Order** which moves items to transaction history.
-- Option to **Back** to main menu.
+- Option to Confirm Order which moves items to transaction history.
+- Option to Back to main menu.
 
 Transaction History
 - Displays all confirmed orders in FIFO order (Queue).
@@ -36,3 +36,4 @@ Setup Instructions
 Compile
 bash
 gcc online_food_order.c -o online_food_order.exe
+.\online_food_order.exe
